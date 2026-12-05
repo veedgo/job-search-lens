@@ -26,13 +26,17 @@ The model also distinguishes three opportunity tracks: **Gray Area**, **Bridge**
 - Maintaining a record of decisions, uncertainties, and corrections.
 - Building a usable, responsive visual presentation from a finished case study.
 
+## Companion case study: designing with AI
+
+[**Designing the Job Search Lens Showcase With AI**](case-study/designing-with-ai.md) documents the creative process behind this page: geometric constraints, problem decomposition, experimentation across several AI graphics tools, precise revisions, visual verification, and the incorporation of original 3D Dodeca lettering into the social preview. It is a separate case study of human judgment in an AI-assisted workflow; the published showcase remains unchanged.
+
 ## View locally
 
 Open [index.html](index.html) in a modern web browser. The page is self-contained: its styling and visual assets are embedded, so no build tools or external image folders are required.
 
 ## Publication
 
-The GitHub Pages link above will work after Pages is enabled for this repository and configured to deploy from the root of the `main` branch. This repository contains the public portfolio showcase; the longer design-with-AI collaboration study is maintained separately.
+The public showcase is hosted with GitHub Pages from the root of the `main` branch. The companion design-process study is kept in this repository, separate from the showcase page.
 
 ## Attribution
 
