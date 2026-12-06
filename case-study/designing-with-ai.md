@@ -76,6 +76,18 @@ Separate **JOB SEARCH** and **LENS** exports allowed different treatment in the 
 
 This was another example of changing the input representation rather than repeatedly asking a generative tool to infer missing structure from a flat image.
 
+## Highlight: The Dodeca font in cross-eyed stereo
+
+![Cross-eyed stereo pair: JOB, SEARCH, and LENS assembled from illuminated dodecahedral edges against a restrained cyan-and-violet geometric background](images/dodeca-stereo-highlight.png)
+
+*Cross-eyed viewing: look through the pair until the two panels fuse into a central three-dimensional image. The left panel represents the right-eye view, and the right panel represents the left-eye view. Open the image at full resolution for easier viewing.*
+
+This composition was developed as a companion illustration for the design-process study, **not** as a replacement for the separate LinkedIn social-preview thumbnail. It uses three stacked words—JOB, SEARCH, and LENS—with the enlarged LENS as a foundation, subtle recession toward a vanishing point outside the frame, and faint scaffold lines explaining how the letters are constructed.
+
+The experiment exposed another important constraint: decorations cannot simply frame the *combined* stereo pair. Background geometry needs corresponding left-eye and right-eye versions, too, or it will not occupy a coherent position when the scene is fused. It also reinforced the difference between the original font—**letters formed by selected dodecahedral edges**—and AI-generated images that merely placed ordinary typography inside polyhedra.
+
+The finished artwork is a visual highlight of the broader method: preserve the defining structure, verify the stereo effect, and enhance the presentation without replacing the subject.
+
 ## 7. What the work demonstrates
 
 This project offers a practical record of several capabilities that matter well beyond graphic design:
