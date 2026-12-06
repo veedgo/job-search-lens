@@ -78,7 +78,7 @@ This was another example of changing the input representation rather than repeat
 
 ## Highlight: The Dodeca font in cross-eyed stereo
 
-![Cross-eyed stereo pair: JOB, SEARCH, and LENS assembled from illuminated dodecahedral edges against a restrained cyan-and-violet geometric background](images/dodeca-stereo-highlight.png)
+![Cross-eyed stereo pair: JOB, SEARCH, and LENS assembled from illuminated dodecahedral edges against a restrained cyan-and-violet geometric background](../dodeca-stereo-highlight.png)
 
 *Cross-eyed viewing: look through the pair until the two panels fuse into a central three-dimensional image. The left panel represents the right-eye view, and the right panel represents the left-eye view. Open the image at full resolution for easier viewing.*
 
